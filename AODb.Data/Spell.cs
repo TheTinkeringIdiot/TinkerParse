@@ -154,7 +154,7 @@ namespace AODb.Data
                     }
                     else if (property.PropertyType == typeof(Hash)) 
                     { 
-                        property.SetValue(this, new Hash(GameText.Cp1252.GetString(reader.ReadBytes(4)))); 
+                        property.SetValue(this, new Hash(GameText.Cp1252.GetString(reader.ReadBytes(4).Reverse().ToArray())));
                     }
                     else if (property.PropertyType == typeof(ActionFlag)) { property.SetValue(this, (ActionFlag)reader.ReadUInt32()); } 
                     else if (property.PropertyType == typeof(MonsterShape)) { property.SetValue(this, (MonsterShape)reader.ReadUInt32()); }
