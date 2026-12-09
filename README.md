@@ -17,7 +17,9 @@ or
 
 All options are optional unless otherwise marked.
 
-`--ao-path` - Required. Path to the Anarchy Online folder (Often C:\Funcom\Anarchy Online)
+`--aopath` - Required. Path to the Anarchy Online folder (Often C:\Funcom\Anarchy Online)
+
+`--prk` - Use the Project Rubika client database.
 
 `-o, --output-dir` - The path where outputs of this application are written. Some options may create subfolders. If not provided, outputs are written to the same folder the application is running in.   
 
@@ -28,6 +30,8 @@ All options are optional unless otherwise marked.
 `--nanos` - Parse all nanoprograms, and output them according to the relevant output option.
 
 `--output-json` - Write parsed nano and/or item data as JSON.
+
+`--errors-file` - Write per-record parse errors as JSON to this file.
 
 `--icons` - Export the game icons.
 
